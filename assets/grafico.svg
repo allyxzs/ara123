@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03211e"/><stop offset="1" stop-color="#063a36"/></linearGradient><linearGradient id="forma" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#0e7490" stop-opacity=".25"/></linearGradient></defs>
+<rect width="880" height="460" rx="18" fill="url(#fundo)"/>
+<text x="48" y="44" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#e6fffb">ARA 123 · mesma volta (24), áreas diferentes</text>
+<text x="48" y="68" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#7dd3c8">quanto mais redonda a forma, mais área ela abraça · demo de 2026-12-16</text>
+<polygon points="92.0,144.0 156.1,255.0 27.9,255.0" fill="url(#forma)" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="92" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">triângulo</text>
+<text x="92" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#22d3ee">27,71</text>
+<text x="92" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<polygon points="232.0,144.0 306.0,218.0 232.0,292.0 158.0,218.0" fill="url(#forma)" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="232" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">quadrado</text>
+<text x="232" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#22d3ee">36</text>
+<text x="232" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<polygon points="372.0,144.0 442.4,195.1 415.5,277.9 328.5,277.9 301.6,195.1" fill="url(#forma)" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="372" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">pentágono</text>
+<text x="372" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#22d3ee">39,64</text>
+<text x="372" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<polygon points="512.0,144.0 576.1,181.0 576.1,255.0 512.0,292.0 447.9,255.0 447.9,181.0" fill="url(#forma)" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="512" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">hexágono</text>
+<text x="512" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#22d3ee">41,57</text>
+<text x="512" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<polygon points="652.0,144.0 704.3,165.7 726.0,218.0 704.3,270.3 652.0,292.0 599.7,270.3 578.0,218.0 599.7,165.7" fill="url(#forma)" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<text x="652" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">octógono</text>
+<text x="652" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#22d3ee">43,46</text>
+<text x="652" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<circle cx="792" cy="218" r="74" fill="url(#forma)" stroke="#a3e635" stroke-width="3"/>
+<text x="792" y="338" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#e6fffb">círculo</text>
+<text x="792" y="368" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#a3e635">45,84</text>
+<text x="792" y="390" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#7dd3c8">área</text>
+<text x="48" y="432" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#7dd3c8">É por isso que abelha faz favo hexagonal e bolha de sabão é redonda: natureza economizando parede.</text>
+</svg>
