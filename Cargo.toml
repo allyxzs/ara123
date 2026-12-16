@@ -1,0 +1,18 @@
+[package]
+name = "ara123"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 123 Geometria Viva — formas, ângulos e medidas com visualizações, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara123"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara123"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
