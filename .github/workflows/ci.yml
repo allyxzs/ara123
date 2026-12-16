@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testes
+        run: |
+          chmod +x bin/ara123
+          cargo test
+          cargo build --release
+          ./bin/ara123 --version
+      - name: Demonstração determinística
+        run: ./bin/ara123 demo
+      - name: Comando principal no exemplo
+        run: ./bin/ara123 calcular exemplo/forma.json
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara123 grafico /tmp/grafico-123.svg
+          diff assets/grafico.svg /tmp/grafico-123.svg
